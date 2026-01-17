@@ -26,3 +26,9 @@ To use with Cloudflare Workers AI, set the `Hostname` field on the UI to `http:/
 ![screenshot1](/screenshot1.jpg?raw=true)
 
 ![screenshot2](/screenshot2.jpg?raw=true)
+
+---
+
+## Credits
+
+Made by r3ap3r editz
